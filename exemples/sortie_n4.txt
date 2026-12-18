@@ -1,0 +1,6 @@
+Solution pour n = 4 (0.002 s) :
+· ♛ · ·
+· · · ♛
+♛ · · ·
+· · ♛ ·
+Reines (ligne, colonne) : (1,2), (2,4), (3,1), (4,3)

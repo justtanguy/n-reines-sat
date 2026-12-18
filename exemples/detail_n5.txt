@@ -1,0 +1,19 @@
+Variables : x1 .. x25  (x(i,j) = vrai ssi une reine est en ligne i, colonne j)
+  contrainte ligne      :   100 formules, exemple : (x1 → ¬x2)
+  contrainte colonne    :   100 formules, exemple : (x1 → ¬x6)
+  contrainte diagonales :   120 formules, exemple : (x1 → ¬x7)
+  contrainte existence  :     5 formules, exemple : (x1 ∨ x2 ∨ x3 ∨ x4 ∨ x5)
+CNF obtenue : 165 clauses sur 25 variables
+Conversion de l'exemple :
+  formule          : (x1 → ¬x2)
+  sans implication : (¬x1 ∨ ¬x2)
+  après De Morgan  : (¬x1 ∨ ¬x2)
+  en CNF           : [[-1, -2]]
+
+Solution pour n = 5 (0.002 s) :
+♛ · · · ·
+· · ♛ · ·
+· · · · ♛
+· ♛ · · ·
+· · · ♛ ·
+Reines (ligne, colonne) : (1,1), (2,3), (3,5), (4,2), (5,4)
